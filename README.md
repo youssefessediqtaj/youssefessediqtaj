@@ -163,7 +163,7 @@ I like mixing **clean code**, **UI/UX**, **business thinking**, and a little bit
 <table>
   <tr>
     <td width="50%">
-      <h3>🟨 Papillon Maroc Pub</h3>
+      <h3>Papillon Maroc Pub</h3>
       <p><b>Client Project — Casablanca, Morocco</b></p>
       <p>
         WordPress / WooCommerce B2B catalogue website for a Casablanca-based company
@@ -178,7 +178,7 @@ I like mixing **clean code**, **UI/UX**, **business thinking**, and a little bit
       </p>
     </td>
     <td width="50%">
-      <h3>🟥 RenovaPro</h3>
+      <h3>RenovaPro</h3>
       <p><b>Client Project — Reims, France</b></p>
       <p>
         Professional showcase website for a renovation company with modern UI,
@@ -195,7 +195,7 @@ I like mixing **clean code**, **UI/UX**, **business thinking**, and a little bit
   </tr>
   <tr>
     <td width="50%">
-      <h3>🟩 E-EDU.MA</h3>
+      <h3>E-EDU.MA</h3>
       <p><b>Personal SaaS — Coming Soon</b></p>
       <p>
         EdTech SaaS idea for online courses, video lessons, live sessions,
@@ -210,7 +210,7 @@ I like mixing **clean code**, **UI/UX**, **business thinking**, and a little bit
       </p>
     </td>
     <td width="50%">
-      <h3>🟦 Marsa Maroc / ANP Internship App</h3>
+      <h3>Marsa Maroc / ANP Internship App</h3>
       <p><b>Internal App — Casablanca, Morocco</b></p>
       <p>
         Internship web application focused on logistics, truck circuits,
