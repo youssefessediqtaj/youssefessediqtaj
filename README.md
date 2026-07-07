@@ -229,7 +229,7 @@ I like mixing **clean code**, **UI/UX**, **business thinking**, and a little bit
 
 ---
 
-## 🎮 Current Quest
+## Current Quest
 
 ```txt
 ┌─[ active_quests.json ]────────────────────────────────────┐
@@ -245,7 +245,7 @@ I like mixing **clean code**, **UI/UX**, **business thinking**, and a little bit
 
 ---
 
-## 🧠 Dev Facts
+## Dev Facts
 
 ```js
 const youssef = {
@@ -260,7 +260,7 @@ const youssef = {
 
 ---
 
-## 📡 Connect With Me
+## Connect With Me
 
 <div align="center">
 
